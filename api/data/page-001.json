@@ -1,0 +1,952 @@
+[
+  {
+    "id": 1,
+    "name": {
+      "fa": "ارغنج‌خواه",
+      "en": "Arghanj Khwa",
+      "ps": "ارغنجخواه"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 2,
+    "name": {
+      "fa": "ارگو",
+      "en": "Argo",
+      "ps": "ارګو"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 3,
+    "name": {
+      "fa": "بهارک",
+      "en": "Baharak",
+      "ps": "بهارک"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 4,
+    "name": {
+      "fa": "درایم",
+      "en": "Darayim",
+      "ps": "درایم"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 5,
+    "name": {
+      "fa": "نسی",
+      "en": "Darwaz-e Bala",
+      "ps": "درواز بالا"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 6,
+    "name": {
+      "fa": "مایمی",
+      "en": "Darwaz-e Pain",
+      "ps": "مایمی"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 7,
+    "name": {
+      "fa": "فیض‌آباد",
+      "en": "Fayzabad",
+      "ps": "فیض آباد"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی مرکز ولایت",
+      "en": "Provincial capital district",
+      "ps": "د ولایت مرکزي ولسوالۍ"
+    }
+  },
+  {
+    "id": 8,
+    "name": {
+      "fa": "اشکاشم",
+      "en": "Ishkashim",
+      "ps": "اشکاشم"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 9,
+    "name": {
+      "fa": "جرم",
+      "en": "Jurm",
+      "ps": "جورم"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 10,
+    "name": {
+      "fa": "خاش",
+      "en": "Khash",
+      "ps": "خاش"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 11,
+    "name": {
+      "fa": "خواهان",
+      "en": "Khwahan",
+      "ps": "خواهان"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 12,
+    "name": {
+      "fa": "کشم",
+      "en": "Kishim",
+      "ps": "کشم"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 13,
+    "name": {
+      "fa": "کوهستان",
+      "en": "Kohistan",
+      "ps": "کوهستان"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 14,
+    "name": {
+      "fa": "کوف‌آب",
+      "en": "Kuf Ab",
+      "ps": "کوف آب"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 15,
+    "name": {
+      "fa": "کران و منجان",
+      "en": "Kuran wa Munjan",
+      "ps": "کوران و منجان"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 16,
+    "name": {
+      "fa": "راغستان",
+      "en": "Raghistan",
+      "ps": "راغ"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 17,
+    "name": {
+      "fa": "شهر بزرگ",
+      "en": "Shahri Buzurg",
+      "ps": "شهربزرګ"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 18,
+    "name": {
+      "fa": "شکی",
+      "en": "Shekay",
+      "ps": "شېکی"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 19,
+    "name": {
+      "fa": "شغنان",
+      "en": "Shighnan",
+      "ps": "شغنان"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 20,
+    "name": {
+      "fa": "شهدا",
+      "en": "Shuhada",
+      "ps": "شهدا"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 21,
+    "name": {
+      "fa": "تگاب",
+      "en": "Tagab",
+      "ps": "تګاب"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 22,
+    "name": {
+      "fa": "تیشکان",
+      "en": "Tishkan",
+      "ps": "تېشکان"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 23,
+    "name": {
+      "fa": "واخان",
+      "en": "Wakhan",
+      "ps": "واخان"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 24,
+    "name": {
+      "fa": "وردوج",
+      "en": "Wurduj",
+      "ps": "وردوج"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 25,
+    "name": {
+      "fa": "یفتل پایین",
+      "en": "Yaftali Sufla",
+      "ps": "یفتال سفله"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 26,
+    "name": {
+      "fa": "یمگان",
+      "en": "Yamgan",
+      "ps": "یمګان"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 27,
+    "name": {
+      "fa": "یاوان",
+      "en": "Yawan",
+      "ps": "یاوان"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 28,
+    "name": {
+      "fa": "زیباک",
+      "en": "Zebak",
+      "ps": "زېباک"
+    },
+    "province": {
+      "fa": "بدخشان",
+      "en": "Badakhshan",
+      "ps": "بدخشان"
+    },
+    "province_iso_3166_2": "AF-BDS",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 29,
+    "name": {
+      "fa": "آب‌کمری",
+      "en": "Ab Kamari",
+      "ps": "آبکمری"
+    },
+    "province": {
+      "fa": "بادغیس",
+      "en": "Badghis",
+      "ps": "بادغیس"
+    },
+    "province_iso_3166_2": "AF-BDG",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 30,
+    "name": {
+      "fa": "بالامرغاب",
+      "en": "Bala Murghab",
+      "ps": "بالامرغاب"
+    },
+    "province": {
+      "fa": "بادغیس",
+      "en": "Badghis",
+      "ps": "بادغیس"
+    },
+    "province_iso_3166_2": "AF-BDG",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 31,
+    "name": {
+      "fa": "غورماچ",
+      "en": "Ghormach",
+      "ps": "غورماچ"
+    },
+    "province": {
+      "fa": "بادغیس",
+      "en": "Badghis",
+      "ps": "بادغیس"
+    },
+    "province_iso_3166_2": "AF-BDG",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 32,
+    "name": {
+      "fa": "جوند",
+      "en": "Jawand",
+      "ps": "جوند"
+    },
+    "province": {
+      "fa": "بادغیس",
+      "en": "Badghis",
+      "ps": "بادغیس"
+    },
+    "province_iso_3166_2": "AF-BDG",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 33,
+    "name": {
+      "fa": "مقر",
+      "en": "Muqur",
+      "ps": "مقر"
+    },
+    "province": {
+      "fa": "بادغیس",
+      "en": "Badghis",
+      "ps": "بادغیس"
+    },
+    "province_iso_3166_2": "AF-BDG",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 34,
+    "name": {
+      "fa": "قادس",
+      "en": "Qadis",
+      "ps": "قادیس"
+    },
+    "province": {
+      "fa": "بادغیس",
+      "en": "Badghis",
+      "ps": "بادغیس"
+    },
+    "province_iso_3166_2": "AF-BDG",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 35,
+    "name": {
+      "fa": "قلعه‌نو",
+      "en": "Qala e Naw",
+      "ps": "قلعه نو"
+    },
+    "province": {
+      "fa": "بادغیس",
+      "en": "Badghis",
+      "ps": "بادغیس"
+    },
+    "province_iso_3166_2": "AF-BDG",
+    "type": {
+      "fa": "ولسوالی مرکز ولایت",
+      "en": "Provincial capital district",
+      "ps": "د ولایت مرکزي ولسوالۍ"
+    }
+  },
+  {
+    "id": 36,
+    "name": {
+      "fa": "اندراب",
+      "en": "Andarab",
+      "ps": "اندراب"
+    },
+    "province": {
+      "fa": "بغلان",
+      "en": "Baghlan",
+      "ps": "بغلان"
+    },
+    "province_iso_3166_2": "AF-BGL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 37,
+    "name": {
+      "fa": "بغلان جدید",
+      "en": "Baghlani Jadid",
+      "ps": "نوی بغلان"
+    },
+    "province": {
+      "fa": "بغلان",
+      "en": "Baghlan",
+      "ps": "بغلان"
+    },
+    "province_iso_3166_2": "AF-BGL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 38,
+    "name": {
+      "fa": "برکه",
+      "en": "Burka",
+      "ps": "برکه"
+    },
+    "province": {
+      "fa": "بغلان",
+      "en": "Baghlan",
+      "ps": "بغلان"
+    },
+    "province_iso_3166_2": "AF-BGL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 39,
+    "name": {
+      "fa": "دهانه غوری",
+      "en": "Dahana i Ghuri",
+      "ps": "دهنه غوری"
+    },
+    "province": {
+      "fa": "بغلان",
+      "en": "Baghlan",
+      "ps": "بغلان"
+    },
+    "province_iso_3166_2": "AF-BGL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 40,
+    "name": {
+      "fa": "ده‌صلاح",
+      "en": "Dih Salah",
+      "ps": "ده صالح"
+    },
+    "province": {
+      "fa": "بغلان",
+      "en": "Baghlan",
+      "ps": "بغلان"
+    },
+    "province_iso_3166_2": "AF-BGL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 41,
+    "name": {
+      "fa": "دوشی",
+      "en": "Dushi",
+      "ps": "دوشی"
+    },
+    "province": {
+      "fa": "بغلان",
+      "en": "Baghlan",
+      "ps": "بغلان"
+    },
+    "province_iso_3166_2": "AF-BGL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 42,
+    "name": {
+      "fa": "فرنگ و غارو",
+      "en": "Farang Wa Gharu",
+      "ps": "فرنګ او غارو"
+    },
+    "province": {
+      "fa": "بغلان",
+      "en": "Baghlan",
+      "ps": "بغلان"
+    },
+    "province_iso_3166_2": "AF-BGL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 43,
+    "name": {
+      "fa": "گذرگاه نور",
+      "en": "Guzargahi Nur",
+      "ps": "ګذرګاه نور"
+    },
+    "province": {
+      "fa": "بغلان",
+      "en": "Baghlan",
+      "ps": "بغلان"
+    },
+    "province_iso_3166_2": "AF-BGL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 44,
+    "name": {
+      "fa": "خنجان",
+      "en": "Khinjan",
+      "ps": "خنجان"
+    },
+    "province": {
+      "fa": "بغلان",
+      "en": "Baghlan",
+      "ps": "بغلان"
+    },
+    "province_iso_3166_2": "AF-BGL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 45,
+    "name": {
+      "fa": "خوست و فرنگ",
+      "en": "Khost wa Fereng",
+      "ps": "خوست او فرنگ"
+    },
+    "province": {
+      "fa": "بغلان",
+      "en": "Baghlan",
+      "ps": "بغلان"
+    },
+    "province_iso_3166_2": "AF-BGL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 46,
+    "name": {
+      "fa": "جلگه",
+      "en": "Khwaja Hijran",
+      "ps": "خواجه هجران"
+    },
+    "province": {
+      "fa": "بغلان",
+      "en": "Baghlan",
+      "ps": "بغلان"
+    },
+    "province_iso_3166_2": "AF-BGL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 47,
+    "name": {
+      "fa": "نهرین",
+      "en": "Nahrin",
+      "ps": "ناهرین"
+    },
+    "province": {
+      "fa": "بغلان",
+      "en": "Baghlan",
+      "ps": "بغلان"
+    },
+    "province_iso_3166_2": "AF-BGL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 48,
+    "name": {
+      "fa": "پل حصار",
+      "en": "Puli Hisar",
+      "ps": "پل حصار"
+    },
+    "province": {
+      "fa": "بغلان",
+      "en": "Baghlan",
+      "ps": "بغلان"
+    },
+    "province_iso_3166_2": "AF-BGL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 49,
+    "name": {
+      "fa": "پلخمری",
+      "en": "Puli Khumri",
+      "ps": "پلخمری"
+    },
+    "province": {
+      "fa": "بغلان",
+      "en": "Baghlan",
+      "ps": "بغلان"
+    },
+    "province_iso_3166_2": "AF-BGL",
+    "type": {
+      "fa": "ولسوالی مرکز ولایت",
+      "en": "Provincial capital district",
+      "ps": "د ولایت مرکزي ولسوالۍ"
+    }
+  },
+  {
+    "id": 50,
+    "name": {
+      "fa": "تاله و برفک",
+      "en": "Tala wa Barfak",
+      "ps": "تاله او برفک"
+    },
+    "province": {
+      "fa": "بغلان",
+      "en": "Baghlan",
+      "ps": "بغلان"
+    },
+    "province_iso_3166_2": "AF-BGL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  }
+]

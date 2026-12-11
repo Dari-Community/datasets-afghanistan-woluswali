@@ -1,0 +1,952 @@
+[
+  {
+    "id": 251,
+    "name": {
+      "fa": "سرکانی",
+      "en": "Sirkanay",
+      "ps": "سرکاڼو"
+    },
+    "province": {
+      "fa": "کنر",
+      "en": "Kunar",
+      "ps": "کنر"
+    },
+    "province_iso_3166_2": "AF-KNR",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 252,
+    "name": {
+      "fa": "وته‌پور",
+      "en": "Watapur",
+      "ps": "وټه پور"
+    },
+    "province": {
+      "fa": "کنر",
+      "en": "Kunar",
+      "ps": "کنر"
+    },
+    "province_iso_3166_2": "AF-KNR",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 253,
+    "name": {
+      "fa": "علی‌آباد",
+      "en": "Ali Abad",
+      "ps": "علی آباد"
+    },
+    "province": {
+      "fa": "کندز",
+      "en": "Kunduz",
+      "ps": "کندز"
+    },
+    "province_iso_3166_2": "AF-KDZ",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 254,
+    "name": {
+      "fa": "اقتاش",
+      "en": "Aqtash",
+      "ps": "اقتاش"
+    },
+    "province": {
+      "fa": "کندز",
+      "en": "Kunduz",
+      "ps": "کندز"
+    },
+    "province_iso_3166_2": "AF-KDZ",
+    "type": {
+      "fa": "ولسوالی موقت",
+      "en": "Temporary district",
+      "ps": "موقتي ولسوالۍ"
+    }
+  },
+  {
+    "id": 255,
+    "name": {
+      "fa": "ارچی",
+      "en": "Archi",
+      "ps": "ارچی"
+    },
+    "province": {
+      "fa": "کندز",
+      "en": "Kunduz",
+      "ps": "کندز"
+    },
+    "province_iso_3166_2": "AF-KDZ",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 256,
+    "name": {
+      "fa": "چهاردره",
+      "en": "Char Dara",
+      "ps": "چاردره"
+    },
+    "province": {
+      "fa": "کندز",
+      "en": "Kunduz",
+      "ps": "کندز"
+    },
+    "province_iso_3166_2": "AF-KDZ",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 257,
+    "name": {
+      "fa": "گل تیپه",
+      "en": "Gultipah",
+      "ps": "گل تیپه"
+    },
+    "province": {
+      "fa": "کندز",
+      "en": "Kunduz",
+      "ps": "کندز"
+    },
+    "province_iso_3166_2": "AF-KDZ",
+    "type": {
+      "fa": "ولسوالی موقت",
+      "en": "Temporary district",
+      "ps": "موقتي ولسوالۍ"
+    }
+  },
+  {
+    "id": 258,
+    "name": {
+      "fa": "امام‌صاحب",
+      "en": "Imam Sahib",
+      "ps": "امام صیب"
+    },
+    "province": {
+      "fa": "کندز",
+      "en": "Kunduz",
+      "ps": "کندز"
+    },
+    "province_iso_3166_2": "AF-KDZ",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 259,
+    "name": {
+      "fa": "کلباد",
+      "en": "Kalbad",
+      "ps": "کلباد"
+    },
+    "province": {
+      "fa": "کندز",
+      "en": "Kunduz",
+      "ps": "کندز"
+    },
+    "province_iso_3166_2": "AF-KDZ",
+    "type": {
+      "fa": "ولسوالی موقت",
+      "en": "Temporary district",
+      "ps": "موقتي ولسوالۍ"
+    }
+  },
+  {
+    "id": 260,
+    "name": {
+      "fa": "خان‌آباد",
+      "en": "Khan Abad",
+      "ps": "خان آباد"
+    },
+    "province": {
+      "fa": "کندز",
+      "en": "Kunduz",
+      "ps": "کندز"
+    },
+    "province_iso_3166_2": "AF-KDZ",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 261,
+    "name": {
+      "fa": "قندوز",
+      "en": "Kunduz",
+      "ps": "قندوز"
+    },
+    "province": {
+      "fa": "کندز",
+      "en": "Kunduz",
+      "ps": "کندز"
+    },
+    "province_iso_3166_2": "AF-KDZ",
+    "type": {
+      "fa": "ولسوالی مرکز ولایت",
+      "en": "Provincial capital district",
+      "ps": "د ولایت مرکزي ولسوالۍ"
+    }
+  },
+  {
+    "id": 262,
+    "name": {
+      "fa": "قلعه ذال",
+      "en": "Qalay-I-Zal",
+      "ps": "قلا زال"
+    },
+    "province": {
+      "fa": "کندز",
+      "en": "Kunduz",
+      "ps": "کندز"
+    },
+    "province_iso_3166_2": "AF-KDZ",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 263,
+    "name": {
+      "fa": "علینگار",
+      "en": "Alingar",
+      "ps": "الینگار"
+    },
+    "province": {
+      "fa": "لغمان",
+      "en": "Laghman",
+      "ps": "لغمان"
+    },
+    "province_iso_3166_2": "AF-LAG",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 264,
+    "name": {
+      "fa": "علیشنگ",
+      "en": "Alishing",
+      "ps": "الیشنگ"
+    },
+    "province": {
+      "fa": "لغمان",
+      "en": "Laghman",
+      "ps": "لغمان"
+    },
+    "province_iso_3166_2": "AF-LAG",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 265,
+    "name": {
+      "fa": "بادپش",
+      "en": "Badpash",
+      "ps": "بادپش"
+    },
+    "province": {
+      "fa": "لغمان",
+      "en": "Laghman",
+      "ps": "لغمان"
+    },
+    "province_iso_3166_2": "AF-LAG",
+    "type": {
+      "fa": "ولسوالی موقت",
+      "en": "Temporary district",
+      "ps": "موقتي ولسوالۍ"
+    }
+  },
+  {
+    "id": 266,
+    "name": {
+      "fa": "دولت‌شاه",
+      "en": "Dawlat Shah",
+      "ps": "دولتشاه"
+    },
+    "province": {
+      "fa": "لغمان",
+      "en": "Laghman",
+      "ps": "لغمان"
+    },
+    "province_iso_3166_2": "AF-LAG",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 267,
+    "name": {
+      "fa": "مهترلام",
+      "en": "Mihtarlam",
+      "ps": "مهترلام"
+    },
+    "province": {
+      "fa": "لغمان",
+      "en": "Laghman",
+      "ps": "لغمان"
+    },
+    "province_iso_3166_2": "AF-LAG",
+    "type": {
+      "fa": "ولسوالی مرکز ولایت",
+      "en": "Provincial capital district",
+      "ps": "د ولایت مرکزي ولسوالۍ"
+    }
+  },
+  {
+    "id": 268,
+    "name": {
+      "fa": "قرغه‌ای",
+      "en": "Qarghayi",
+      "ps": "قرغیو"
+    },
+    "province": {
+      "fa": "لغمان",
+      "en": "Laghman",
+      "ps": "لغمان"
+    },
+    "province_iso_3166_2": "AF-LAG",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 269,
+    "name": {
+      "fa": "ازره",
+      "en": "Azra",
+      "ps": "ازره"
+    },
+    "province": {
+      "fa": "لوگر",
+      "en": "Logar",
+      "ps": "لوګر"
+    },
+    "province_iso_3166_2": "AF-LOG",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 270,
+    "name": {
+      "fa": "برکی برک",
+      "en": "Baraki Barak",
+      "ps": "برکی برک"
+    },
+    "province": {
+      "fa": "لوگر",
+      "en": "Logar",
+      "ps": "لوګر"
+    },
+    "province_iso_3166_2": "AF-LOG",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 271,
+    "name": {
+      "fa": "چرخ",
+      "en": "Charkh",
+      "ps": "څرخ"
+    },
+    "province": {
+      "fa": "لوگر",
+      "en": "Logar",
+      "ps": "لوګر"
+    },
+    "province_iso_3166_2": "AF-LOG",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 272,
+    "name": {
+      "fa": "خروار",
+      "en": "Kharwar",
+      "ps": "خروار"
+    },
+    "province": {
+      "fa": "لوگر",
+      "en": "Logar",
+      "ps": "لوګر"
+    },
+    "province_iso_3166_2": "AF-LOG",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 273,
+    "name": {
+      "fa": "خوشی",
+      "en": "Khoshi",
+      "ps": "خوښی"
+    },
+    "province": {
+      "fa": "لوگر",
+      "en": "Logar",
+      "ps": "لوګر"
+    },
+    "province_iso_3166_2": "AF-LOG",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 274,
+    "name": {
+      "fa": "محمدآغه",
+      "en": "Mohammad Agha",
+      "ps": "محمد آغې"
+    },
+    "province": {
+      "fa": "لوگر",
+      "en": "Logar",
+      "ps": "لوګر"
+    },
+    "province_iso_3166_2": "AF-LOG",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 275,
+    "name": {
+      "fa": "پل علم",
+      "en": "Pul-i-Alam",
+      "ps": "پل علم"
+    },
+    "province": {
+      "fa": "لوگر",
+      "en": "Logar",
+      "ps": "لوګر"
+    },
+    "province_iso_3166_2": "AF-LOG",
+    "type": {
+      "fa": "ولسوالی مرکز ولایت",
+      "en": "Provincial capital district",
+      "ps": "د ولایت مرکزي ولسوالۍ"
+    }
+  },
+  {
+    "id": 276,
+    "name": {
+      "fa": "اچین",
+      "en": "Achin",
+      "ps": "اچین"
+    },
+    "province": {
+      "fa": "ننگرهار",
+      "en": "Nangarhar",
+      "ps": "ننګرهار"
+    },
+    "province_iso_3166_2": "AF-NAN",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 277,
+    "name": {
+      "fa": "بتی‌کوت",
+      "en": "Bati Kot",
+      "ps": "بټی کوټ"
+    },
+    "province": {
+      "fa": "ننگرهار",
+      "en": "Nangarhar",
+      "ps": "ننګرهار"
+    },
+    "province_iso_3166_2": "AF-NAN",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 278,
+    "name": {
+      "fa": "بهسود",
+      "en": "Bihsud",
+      "ps": "بهسود"
+    },
+    "province": {
+      "fa": "ننگرهار",
+      "en": "Nangarhar",
+      "ps": "ننګرهار"
+    },
+    "province_iso_3166_2": "AF-NAN",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 279,
+    "name": {
+      "fa": "چپرهار",
+      "en": "Chaparhar",
+      "ps": "چپرهار"
+    },
+    "province": {
+      "fa": "ننگرهار",
+      "en": "Nangarhar",
+      "ps": "ننګرهار"
+    },
+    "province_iso_3166_2": "AF-NAN",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 280,
+    "name": {
+      "fa": "دره‌نور",
+      "en": "Dara-I-Nur",
+      "ps": "دره نور"
+    },
+    "province": {
+      "fa": "ننگرهار",
+      "en": "Nangarhar",
+      "ps": "ننګرهار"
+    },
+    "province_iso_3166_2": "AF-NAN",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 281,
+    "name": {
+      "fa": "دربابا",
+      "en": "Dur Baba",
+      "ps": "دور بابا"
+    },
+    "province": {
+      "fa": "ننگرهار",
+      "en": "Nangarhar",
+      "ps": "ننګرهار"
+    },
+    "province_iso_3166_2": "AF-NAN",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 282,
+    "name": {
+      "fa": "گوشته",
+      "en": "Goshta",
+      "ps": "ګوشته"
+    },
+    "province": {
+      "fa": "ننگرهار",
+      "en": "Nangarhar",
+      "ps": "ننګرهار"
+    },
+    "province_iso_3166_2": "AF-NAN",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 283,
+    "name": {
+      "fa": "ده‌بالا",
+      "en": "Haska Mina",
+      "ps": "هسکه مېنه"
+    },
+    "province": {
+      "fa": "ننگرهار",
+      "en": "Nangarhar",
+      "ps": "ننګرهار"
+    },
+    "province_iso_3166_2": "AF-NAN",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 284,
+    "name": {
+      "fa": "حصارک",
+      "en": "Hesarak",
+      "ps": "حسارک"
+    },
+    "province": {
+      "fa": "ننگرهار",
+      "en": "Nangarhar",
+      "ps": "ننګرهار"
+    },
+    "province_iso_3166_2": "AF-NAN",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 285,
+    "name": {
+      "fa": "جلال‌آباد",
+      "en": "Jalalabad",
+      "ps": "جلال اباد"
+    },
+    "province": {
+      "fa": "ننگرهار",
+      "en": "Nangarhar",
+      "ps": "ننګرهار"
+    },
+    "province_iso_3166_2": "AF-NAN",
+    "type": {
+      "fa": "ولسوالی مرکز ولایت",
+      "en": "Provincial capital district",
+      "ps": "د ولایت مرکزي ولسوالۍ"
+    }
+  },
+  {
+    "id": 286,
+    "name": {
+      "fa": "کامه",
+      "en": "Kama",
+      "ps": "کامه"
+    },
+    "province": {
+      "fa": "ننگرهار",
+      "en": "Nangarhar",
+      "ps": "ننګرهار"
+    },
+    "province_iso_3166_2": "AF-NAN",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 287,
+    "name": {
+      "fa": "خوگیانی",
+      "en": "Khogyani",
+      "ps": "خوګیاڼی"
+    },
+    "province": {
+      "fa": "ننگرهار",
+      "en": "Nangarhar",
+      "ps": "ننګرهار"
+    },
+    "province_iso_3166_2": "AF-NAN",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 288,
+    "name": {
+      "fa": "کوت",
+      "en": "Kot",
+      "ps": "کوټ"
+    },
+    "province": {
+      "fa": "ننگرهار",
+      "en": "Nangarhar",
+      "ps": "ننګرهار"
+    },
+    "province_iso_3166_2": "AF-NAN",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 289,
+    "name": {
+      "fa": "کوزکنر",
+      "en": "Kuz Kunar",
+      "ps": "کوز کونړ"
+    },
+    "province": {
+      "fa": "ننگرهار",
+      "en": "Nangarhar",
+      "ps": "ننګرهار"
+    },
+    "province_iso_3166_2": "AF-NAN",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 290,
+    "name": {
+      "fa": "لعل‌پور",
+      "en": "Lal Pur",
+      "ps": "لالپوره"
+    },
+    "province": {
+      "fa": "ننگرهار",
+      "en": "Nangarhar",
+      "ps": "ننګرهار"
+    },
+    "province_iso_3166_2": "AF-NAN",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 291,
+    "name": {
+      "fa": "دره‌مهمند",
+      "en": "Momand Dara",
+      "ps": "مومند دره"
+    },
+    "province": {
+      "fa": "ننگرهار",
+      "en": "Nangarhar",
+      "ps": "ننګرهار"
+    },
+    "province_iso_3166_2": "AF-NAN",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 292,
+    "name": {
+      "fa": "نازیان",
+      "en": "Nazyan",
+      "ps": "نازیان"
+    },
+    "province": {
+      "fa": "ننگرهار",
+      "en": "Nangarhar",
+      "ps": "ننګرهار"
+    },
+    "province_iso_3166_2": "AF-NAN",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 293,
+    "name": {
+      "fa": "پچیر و اگام",
+      "en": "Pachir Aw Agam",
+      "ps": "پچیر او اګام"
+    },
+    "province": {
+      "fa": "ننگرهار",
+      "en": "Nangarhar",
+      "ps": "ننګرهار"
+    },
+    "province_iso_3166_2": "AF-NAN",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 294,
+    "name": {
+      "fa": "رودات",
+      "en": "Rodat",
+      "ps": "رودات"
+    },
+    "province": {
+      "fa": "ننگرهار",
+      "en": "Nangarhar",
+      "ps": "ننګرهار"
+    },
+    "province_iso_3166_2": "AF-NAN",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 295,
+    "name": {
+      "fa": "شیرزاد",
+      "en": "Sherzad",
+      "ps": "شېرزاد"
+    },
+    "province": {
+      "fa": "ننگرهار",
+      "en": "Nangarhar",
+      "ps": "ننګرهار"
+    },
+    "province_iso_3166_2": "AF-NAN",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 296,
+    "name": {
+      "fa": "شینوار",
+      "en": "Shinwar",
+      "ps": "شینوار"
+    },
+    "province": {
+      "fa": "ننگرهار",
+      "en": "Nangarhar",
+      "ps": "ننګرهار"
+    },
+    "province_iso_3166_2": "AF-NAN",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 297,
+    "name": {
+      "fa": "اسپین‌غر",
+      "en": "Spin Ghar",
+      "ps": "اسپین‌غر"
+    },
+    "province": {
+      "fa": "ننگرهار",
+      "en": "Nangarhar",
+      "ps": "ننګرهار"
+    },
+    "province_iso_3166_2": "AF-NAN",
+    "type": {
+      "fa": "ولسوالی موقت",
+      "en": "Temporary district",
+      "ps": "موقتي ولسوالۍ"
+    }
+  },
+  {
+    "id": 298,
+    "name": {
+      "fa": "سرخ‌رود",
+      "en": "Surkh-Rod",
+      "ps": "سره رود"
+    },
+    "province": {
+      "fa": "ننگرهار",
+      "en": "Nangarhar",
+      "ps": "ننګرهار"
+    },
+    "province_iso_3166_2": "AF-NAN",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 299,
+    "name": {
+      "fa": "چهاربرجک",
+      "en": "Chahar Burjak",
+      "ps": "چاربورجک"
+    },
+    "province": {
+      "fa": "نیمروز",
+      "en": "Nimroz",
+      "ps": "نیمروز"
+    },
+    "province_iso_3166_2": "AF-NIM",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 300,
+    "name": {
+      "fa": "چخانسور",
+      "en": "Chakhansur",
+      "ps": "چخانسور"
+    },
+    "province": {
+      "fa": "نیمروز",
+      "en": "Nimroz",
+      "ps": "نیمروز"
+    },
+    "province_iso_3166_2": "AF-NIM",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  }
+]

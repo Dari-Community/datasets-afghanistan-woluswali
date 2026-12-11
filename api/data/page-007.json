@@ -1,0 +1,952 @@
+[
+  {
+    "id": 301,
+    "name": {
+      "fa": "دلارام",
+      "en": "Dularam",
+      "ps": "دلارام"
+    },
+    "province": {
+      "fa": "نیمروز",
+      "en": "Nimroz",
+      "ps": "نیمروز"
+    },
+    "province_iso_3166_2": "AF-NIM",
+    "type": {
+      "fa": "ولسوالی موقت",
+      "en": "Temporary district",
+      "ps": "موقتي ولسوالۍ"
+    }
+  },
+  {
+    "id": 302,
+    "name": {
+      "fa": "کنگ",
+      "en": "Kang",
+      "ps": "کنگ"
+    },
+    "province": {
+      "fa": "نیمروز",
+      "en": "Nimroz",
+      "ps": "نیمروز"
+    },
+    "province_iso_3166_2": "AF-NIM",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 303,
+    "name": {
+      "fa": "خاشرود",
+      "en": "Khash Rod",
+      "ps": "خاش رود"
+    },
+    "province": {
+      "fa": "نیمروز",
+      "en": "Nimroz",
+      "ps": "نیمروز"
+    },
+    "province_iso_3166_2": "AF-NIM",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 304,
+    "name": {
+      "fa": "زرنج",
+      "en": "Zaranj",
+      "ps": "زرنج"
+    },
+    "province": {
+      "fa": "نیمروز",
+      "en": "Nimroz",
+      "ps": "نیمروز"
+    },
+    "province_iso_3166_2": "AF-NIM",
+    "type": {
+      "fa": "ولسوالی مرکز ولایت",
+      "en": "Provincial capital district",
+      "ps": "د ولایت مرکزي ولسوالۍ"
+    }
+  },
+  {
+    "id": 305,
+    "name": {
+      "fa": "برگ متال",
+      "en": "Barg-i Matal",
+      "ps": "برگمټال"
+    },
+    "province": {
+      "fa": "نورستان",
+      "en": "Nuristan",
+      "ps": "نورستان"
+    },
+    "province_iso_3166_2": "AF-NUR",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 306,
+    "name": {
+      "fa": "دوآب",
+      "en": "Du Ab",
+      "ps": "دو آب"
+    },
+    "province": {
+      "fa": "نورستان",
+      "en": "Nuristan",
+      "ps": "نورستان"
+    },
+    "province_iso_3166_2": "AF-NUR",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 307,
+    "name": {
+      "fa": "کامدیش",
+      "en": "Kamdesh",
+      "ps": "کامدېش"
+    },
+    "province": {
+      "fa": "نورستان",
+      "en": "Nuristan",
+      "ps": "نورستان"
+    },
+    "province_iso_3166_2": "AF-NUR",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 308,
+    "name": {
+      "fa": "مندول",
+      "en": "Mandol",
+      "ps": "منډول"
+    },
+    "province": {
+      "fa": "نورستان",
+      "en": "Nuristan",
+      "ps": "نورستان"
+    },
+    "province_iso_3166_2": "AF-NUR",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 309,
+    "name": {
+      "fa": "نورگرام",
+      "en": "Nurgaram",
+      "ps": "نورگرام"
+    },
+    "province": {
+      "fa": "نورستان",
+      "en": "Nuristan",
+      "ps": "نورستان"
+    },
+    "province_iso_3166_2": "AF-NUR",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 310,
+    "name": {
+      "fa": "پارون",
+      "en": "Parun",
+      "ps": "پارون"
+    },
+    "province": {
+      "fa": "نورستان",
+      "en": "Nuristan",
+      "ps": "نورستان"
+    },
+    "province_iso_3166_2": "AF-NUR",
+    "type": {
+      "fa": "ولسوالی مرکز ولایت",
+      "en": "Provincial capital district",
+      "ps": "د ولایت مرکزي ولسوالۍ"
+    }
+  },
+  {
+    "id": 311,
+    "name": {
+      "fa": "واما",
+      "en": "Wama",
+      "ps": "واما"
+    },
+    "province": {
+      "fa": "نورستان",
+      "en": "Nuristan",
+      "ps": "نورستان"
+    },
+    "province_iso_3166_2": "AF-NUR",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 312,
+    "name": {
+      "fa": "وایگل",
+      "en": "Waygal",
+      "ps": "وایگل"
+    },
+    "province": {
+      "fa": "نورستان",
+      "en": "Nuristan",
+      "ps": "نورستان"
+    },
+    "province_iso_3166_2": "AF-NUR",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 313,
+    "name": {
+      "fa": "برمل",
+      "en": "Barmal",
+      "ps": "برمل"
+    },
+    "province": {
+      "fa": "پکتیکا",
+      "en": "Paktika",
+      "ps": "پکتیکا"
+    },
+    "province_iso_3166_2": "AF-PIA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 314,
+    "name": {
+      "fa": "دیله",
+      "en": "Dila",
+      "ps": "ډیله"
+    },
+    "province": {
+      "fa": "پکتیکا",
+      "en": "Paktika",
+      "ps": "پکتیکا"
+    },
+    "province_iso_3166_2": "AF-PIA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 315,
+    "name": {
+      "fa": "گیان",
+      "en": "Gayan",
+      "ps": "ګیان"
+    },
+    "province": {
+      "fa": "پکتیکا",
+      "en": "Paktika",
+      "ps": "پکتیکا"
+    },
+    "province_iso_3166_2": "AF-PIA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 316,
+    "name": {
+      "fa": "گومل",
+      "en": "Gomal",
+      "ps": "ګومل"
+    },
+    "province": {
+      "fa": "پکتیکا",
+      "en": "Paktika",
+      "ps": "پکتیکا"
+    },
+    "province_iso_3166_2": "AF-PIA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 317,
+    "name": {
+      "fa": "جانی‌خیل",
+      "en": "Janikhel",
+      "ps": "جانی خېل"
+    },
+    "province": {
+      "fa": "پکتیکا",
+      "en": "Paktika",
+      "ps": "پکتیکا"
+    },
+    "province_iso_3166_2": "AF-PIA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 318,
+    "name": {
+      "fa": "خیرکوت",
+      "en": "Khairkot",
+      "ps": "زرغون"
+    },
+    "province": {
+      "fa": "پکتیکا",
+      "en": "Paktika",
+      "ps": "پکتیکا"
+    },
+    "province_iso_3166_2": "AF-PIA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 319,
+    "name": {
+      "fa": "متاخان",
+      "en": "Mata Khan",
+      "ps": "مټه خان"
+    },
+    "province": {
+      "fa": "پکتیکا",
+      "en": "Paktika",
+      "ps": "پکتیکا"
+    },
+    "province_iso_3166_2": "AF-PIA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 320,
+    "name": {
+      "fa": "نیکه",
+      "en": "Nika",
+      "ps": "نېکه"
+    },
+    "province": {
+      "fa": "پکتیکا",
+      "en": "Paktika",
+      "ps": "پکتیکا"
+    },
+    "province_iso_3166_2": "AF-PIA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 321,
+    "name": {
+      "fa": "اومنه",
+      "en": "Omna",
+      "ps": "اومنا"
+    },
+    "province": {
+      "fa": "پکتیکا",
+      "en": "Paktika",
+      "ps": "پکتیکا"
+    },
+    "province_iso_3166_2": "AF-PIA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 322,
+    "name": {
+      "fa": "سر روضه",
+      "en": "Sar Hawza",
+      "ps": "سرحوزه"
+    },
+    "province": {
+      "fa": "پکتیکا",
+      "en": "Paktika",
+      "ps": "پکتیکا"
+    },
+    "province_iso_3166_2": "AF-PIA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 323,
+    "name": {
+      "fa": "شرن",
+      "en": "Sharana",
+      "ps": "شرن"
+    },
+    "province": {
+      "fa": "پکتیکا",
+      "en": "Paktika",
+      "ps": "پکتیکا"
+    },
+    "province_iso_3166_2": "AF-PIA",
+    "type": {
+      "fa": "ولسوالی مرکز ولایت",
+      "en": "Provincial capital district",
+      "ps": "د ولایت مرکزي ولسوالۍ"
+    }
+  },
+  {
+    "id": 324,
+    "name": {
+      "fa": "سروبی",
+      "en": "Surobi",
+      "ps": "سروبی"
+    },
+    "province": {
+      "fa": "پکتیکا",
+      "en": "Paktika",
+      "ps": "پکتیکا"
+    },
+    "province_iso_3166_2": "AF-PIA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 325,
+    "name": {
+      "fa": "تروه",
+      "en": "Terwa",
+      "ps": "تېروه"
+    },
+    "province": {
+      "fa": "پکتیکا",
+      "en": "Paktika",
+      "ps": "پکتیکا"
+    },
+    "province_iso_3166_2": "AF-PIA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 326,
+    "name": {
+      "fa": "ارگون",
+      "en": "Urgun",
+      "ps": "اورگون"
+    },
+    "province": {
+      "fa": "پکتیکا",
+      "en": "Paktika",
+      "ps": "پکتیکا"
+    },
+    "province_iso_3166_2": "AF-PIA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 327,
+    "name": {
+      "fa": "وازه‌خواه",
+      "en": "Waza Khwa",
+      "ps": "وازه خوا"
+    },
+    "province": {
+      "fa": "پکتیکا",
+      "en": "Paktika",
+      "ps": "پکتیکا"
+    },
+    "province_iso_3166_2": "AF-PIA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 328,
+    "name": {
+      "fa": "ورممی",
+      "en": "Wor Mamay",
+      "ps": "ورمامی"
+    },
+    "province": {
+      "fa": "پکتیکا",
+      "en": "Paktika",
+      "ps": "پکتیکا"
+    },
+    "province_iso_3166_2": "AF-PIA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 329,
+    "name": {
+      "fa": "یحیی‌خیل",
+      "en": "Yahyakhel",
+      "ps": "یحیاخېل"
+    },
+    "province": {
+      "fa": "پکتیکا",
+      "en": "Paktika",
+      "ps": "پکتیکا"
+    },
+    "province_iso_3166_2": "AF-PIA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 330,
+    "name": {
+      "fa": "یوسف‌خیل",
+      "en": "Yusufkhel",
+      "ps": "یوسف خېل"
+    },
+    "province": {
+      "fa": "پکتیکا",
+      "en": "Paktika",
+      "ps": "پکتیکا"
+    },
+    "province_iso_3166_2": "AF-PIA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 331,
+    "name": {
+      "fa": "زیروک",
+      "en": "Zerok",
+      "ps": "زېروک"
+    },
+    "province": {
+      "fa": "پکتیکا",
+      "en": "Paktika",
+      "ps": "پکتیکا"
+    },
+    "province_iso_3166_2": "AF-PIA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 332,
+    "name": {
+      "fa": "احمدآباد",
+      "en": "Ahmadabad",
+      "ps": "احمد آباد"
+    },
+    "province": {
+      "fa": "پکتیا",
+      "en": "Paktya",
+      "ps": "پکتیا"
+    },
+    "province_iso_3166_2": "AF-PKA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 333,
+    "name": {
+      "fa": "دند و پتان",
+      "en": "Dand Aw Patan",
+      "ps": "ډنډ او پټان"
+    },
+    "province": {
+      "fa": "پکتیا",
+      "en": "Paktya",
+      "ps": "پکتیا"
+    },
+    "province_iso_3166_2": "AF-PKA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 334,
+    "name": {
+      "fa": "گرده چیری",
+      "en": "Gardah Siray",
+      "ps": "گرده چیری"
+    },
+    "province": {
+      "fa": "پکتیا",
+      "en": "Paktya",
+      "ps": "پکتیا"
+    },
+    "province_iso_3166_2": "AF-PKA",
+    "type": {
+      "fa": "ولسوالی موقت",
+      "en": "Temporary district",
+      "ps": "موقتي ولسوالۍ"
+    }
+  },
+  {
+    "id": 335,
+    "name": {
+      "fa": "گردیز",
+      "en": "Gardez",
+      "ps": "ګردېز"
+    },
+    "province": {
+      "fa": "پکتیا",
+      "en": "Paktya",
+      "ps": "پکتیا"
+    },
+    "province_iso_3166_2": "AF-PKA",
+    "type": {
+      "fa": "ولسوالی مرکز ولایت",
+      "en": "Provincial capital district",
+      "ps": "د ولایت مرکزي ولسوالۍ"
+    }
+  },
+  {
+    "id": 336,
+    "name": {
+      "fa": "جانی‌خیل",
+      "en": "Janikhel",
+      "ps": "جانیخېل"
+    },
+    "province": {
+      "fa": "پکتیا",
+      "en": "Paktya",
+      "ps": "پکتیا"
+    },
+    "province_iso_3166_2": "AF-PKA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 337,
+    "name": {
+      "fa": "لجه منگل",
+      "en": "Lajah Mangel",
+      "ps": "لجه منگل"
+    },
+    "province": {
+      "fa": "پکتیا",
+      "en": "Paktya",
+      "ps": "پکتیا"
+    },
+    "province_iso_3166_2": "AF-PKA",
+    "type": {
+      "fa": "ولسوالی موقت",
+      "en": "Temporary district",
+      "ps": "موقتي ولسوالۍ"
+    }
+  },
+  {
+    "id": 338,
+    "name": {
+      "fa": "لجه احمدخیل",
+      "en": "Lazha Ahmadkhel",
+      "ps": "لاژه احمد خېل"
+    },
+    "province": {
+      "fa": "پکتیا",
+      "en": "Paktya",
+      "ps": "پکتیا"
+    },
+    "province_iso_3166_2": "AF-PKA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 339,
+    "name": {
+      "fa": "میرزاکه",
+      "en": "Mirzakah",
+      "ps": "میرزاکه"
+    },
+    "province": {
+      "fa": "پکتیا",
+      "en": "Paktya",
+      "ps": "پکتیا"
+    },
+    "province_iso_3166_2": "AF-PKA",
+    "type": {
+      "fa": "ولسوالی موقت",
+      "en": "Temporary district",
+      "ps": "موقتي ولسوالۍ"
+    }
+  },
+  {
+    "id": 340,
+    "name": {
+      "fa": "روحانی بابا",
+      "en": "Rohany Baba",
+      "ps": "روحانی بابا"
+    },
+    "province": {
+      "fa": "پکتیا",
+      "en": "Paktya",
+      "ps": "پکتیا"
+    },
+    "province_iso_3166_2": "AF-PKA",
+    "type": {
+      "fa": "ولسوالی موقت",
+      "en": "Temporary district",
+      "ps": "موقتي ولسوالۍ"
+    }
+  },
+  {
+    "id": 341,
+    "name": {
+      "fa": "سیدکرم",
+      "en": "Sayid Karam",
+      "ps": "سید کرم"
+    },
+    "province": {
+      "fa": "پکتیا",
+      "en": "Paktya",
+      "ps": "پکتیا"
+    },
+    "province_iso_3166_2": "AF-PKA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 342,
+    "name": {
+      "fa": "شواک",
+      "en": "Shwak",
+      "ps": "شواک"
+    },
+    "province": {
+      "fa": "پکتیا",
+      "en": "Paktya",
+      "ps": "پکتیا"
+    },
+    "province_iso_3166_2": "AF-PKA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 343,
+    "name": {
+      "fa": "چمکنی",
+      "en": "Tsamkani",
+      "ps": "څمکنۍ"
+    },
+    "province": {
+      "fa": "پکتیا",
+      "en": "Paktya",
+      "ps": "پکتیا"
+    },
+    "province_iso_3166_2": "AF-PKA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 344,
+    "name": {
+      "fa": "زدران",
+      "en": "Zadran",
+      "ps": "ځدراڼ"
+    },
+    "province": {
+      "fa": "پکتیا",
+      "en": "Paktya",
+      "ps": "پکتیا"
+    },
+    "province_iso_3166_2": "AF-PKA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 345,
+    "name": {
+      "fa": "زازی",
+      "en": "Zazi",
+      "ps": "ځاځی"
+    },
+    "province": {
+      "fa": "پکتیا",
+      "en": "Paktya",
+      "ps": "پکتیا"
+    },
+    "province_iso_3166_2": "AF-PKA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 346,
+    "name": {
+      "fa": "زرمت",
+      "en": "Zurmat",
+      "ps": "زرمت"
+    },
+    "province": {
+      "fa": "پکتیا",
+      "en": "Paktya",
+      "ps": "پکتیا"
+    },
+    "province_iso_3166_2": "AF-PKA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 347,
+    "name": {
+      "fa": "آبشار",
+      "en": "Abshar",
+      "ps": "آبشار"
+    },
+    "province": {
+      "fa": "پنجشیر",
+      "en": "Panjshir",
+      "ps": "پنجشیر"
+    },
+    "province_iso_3166_2": "AF-PAN",
+    "type": {
+      "fa": "ولسوالی موقت",
+      "en": "Temporary district",
+      "ps": "موقتي ولسوالۍ"
+    }
+  },
+  {
+    "id": 348,
+    "name": {
+      "fa": "انابه",
+      "en": "Anaba",
+      "ps": "انابه"
+    },
+    "province": {
+      "fa": "پنجشیر",
+      "en": "Panjshir",
+      "ps": "پنجشیر"
+    },
+    "province_iso_3166_2": "AF-PAN",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 349,
+    "name": {
+      "fa": "بازارک",
+      "en": "Bazarak",
+      "ps": "بازارک"
+    },
+    "province": {
+      "fa": "پنجشیر",
+      "en": "Panjshir",
+      "ps": "پنجشیر"
+    },
+    "province_iso_3166_2": "AF-PAN",
+    "type": {
+      "fa": "ولسوالی مرکز ولایت",
+      "en": "Provincial capital district",
+      "ps": "د ولایت مرکزي ولسوالۍ"
+    }
+  },
+  {
+    "id": 350,
+    "name": {
+      "fa": "دره",
+      "en": "Darah",
+      "ps": "دره هزاره"
+    },
+    "province": {
+      "fa": "پنجشیر",
+      "en": "Panjshir",
+      "ps": "پنجشیر"
+    },
+    "province_iso_3166_2": "AF-PAN",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  }
+]

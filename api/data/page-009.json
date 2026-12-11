@@ -1,0 +1,420 @@
+[
+  {
+    "id": 401,
+    "name": {
+      "fa": "شهید حساس",
+      "en": "Shahidi Hassas",
+      "ps": "شهیدې حساس"
+    },
+    "province": {
+      "fa": "ارزگان",
+      "en": "Uruzgan",
+      "ps": "ارزگان"
+    },
+    "province_iso_3166_2": "AF-URU",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 402,
+    "name": {
+      "fa": "ترین‌کوت",
+      "en": "Tarinkot",
+      "ps": "ترینکوټ"
+    },
+    "province": {
+      "fa": "ارزگان",
+      "en": "Uruzgan",
+      "ps": "ارزگان"
+    },
+    "province_iso_3166_2": "AF-URU",
+    "type": {
+      "fa": "ولسوالی مرکز ولایت",
+      "en": "Provincial capital district",
+      "ps": "د ولایت مرکزي ولسوالۍ"
+    }
+  },
+  {
+    "id": 403,
+    "name": {
+      "fa": "چک وردک",
+      "en": "Chaki Wardak",
+      "ps": "چک"
+    },
+    "province": {
+      "fa": "میدان وردک",
+      "en": "Wardak",
+      "ps": "میدان وردګ"
+    },
+    "province_iso_3166_2": "AF-WAR",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 404,
+    "name": {
+      "fa": "دایمرداد",
+      "en": "Day Mirdad",
+      "ps": "دایمرداد"
+    },
+    "province": {
+      "fa": "میدان وردک",
+      "en": "Wardak",
+      "ps": "میدان وردګ"
+    },
+    "province_iso_3166_2": "AF-WAR",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 405,
+    "name": {
+      "fa": "حصه اول بهسود",
+      "en": "Hesa Awal Behsood",
+      "ps": "بهسود"
+    },
+    "province": {
+      "fa": "میدان وردک",
+      "en": "Wardak",
+      "ps": "میدان وردګ"
+    },
+    "province_iso_3166_2": "AF-WAR",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 406,
+    "name": {
+      "fa": "جغتو",
+      "en": "Jaghatu",
+      "ps": "جغتو"
+    },
+    "province": {
+      "fa": "میدان وردک",
+      "en": "Wardak",
+      "ps": "میدان وردګ"
+    },
+    "province_iso_3166_2": "AF-WAR",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 407,
+    "name": {
+      "fa": "جلریز",
+      "en": "Jalrez",
+      "ps": "جلریز"
+    },
+    "province": {
+      "fa": "میدان وردک",
+      "en": "Wardak",
+      "ps": "میدان وردګ"
+    },
+    "province_iso_3166_2": "AF-WAR",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 408,
+    "name": {
+      "fa": "میدان‌شهر",
+      "en": "Maidan Shar",
+      "ps": "میدان ښار"
+    },
+    "province": {
+      "fa": "میدان وردک",
+      "en": "Wardak",
+      "ps": "میدان وردګ"
+    },
+    "province_iso_3166_2": "AF-WAR",
+    "type": {
+      "fa": "ولسوالی مرکز ولایت",
+      "en": "Provincial capital district",
+      "ps": "د ولایت مرکزي ولسوالۍ"
+    }
+  },
+  {
+    "id": 409,
+    "name": {
+      "fa": "مرکز بهسود",
+      "en": "Markazi Bihsud",
+      "ps": "مرکزی بهسود"
+    },
+    "province": {
+      "fa": "میدان وردک",
+      "en": "Wardak",
+      "ps": "میدان وردګ"
+    },
+    "province_iso_3166_2": "AF-WAR",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 410,
+    "name": {
+      "fa": "نرخ",
+      "en": "Nirkh",
+      "ps": "نرخ"
+    },
+    "province": {
+      "fa": "میدان وردک",
+      "en": "Wardak",
+      "ps": "میدان وردګ"
+    },
+    "province_iso_3166_2": "AF-WAR",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 411,
+    "name": {
+      "fa": "سیدآباد",
+      "en": "Saydabad",
+      "ps": "سید آباد"
+    },
+    "province": {
+      "fa": "میدان وردک",
+      "en": "Wardak",
+      "ps": "میدان وردګ"
+    },
+    "province_iso_3166_2": "AF-WAR",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 412,
+    "name": {
+      "fa": "ارغنداب",
+      "en": "Argahandab",
+      "ps": "ارغنداب"
+    },
+    "province": {
+      "fa": "زابل",
+      "en": "Zabul",
+      "ps": "زابل"
+    },
+    "province_iso_3166_2": "AF-ZAB",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 413,
+    "name": {
+      "fa": "اتغر",
+      "en": "Atghar",
+      "ps": "اټغار"
+    },
+    "province": {
+      "fa": "زابل",
+      "en": "Zabul",
+      "ps": "زابل"
+    },
+    "province_iso_3166_2": "AF-ZAB",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 414,
+    "name": {
+      "fa": "دای چوپان",
+      "en": "Dey Chopan",
+      "ps": "دای چوپان"
+    },
+    "province": {
+      "fa": "زابل",
+      "en": "Zabul",
+      "ps": "زابل"
+    },
+    "province_iso_3166_2": "AF-ZAB",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 415,
+    "name": {
+      "fa": "کاکر",
+      "en": "Kakar",
+      "ps": "کاکړ"
+    },
+    "province": {
+      "fa": "زابل",
+      "en": "Zabul",
+      "ps": "زابل"
+    },
+    "province_iso_3166_2": "AF-ZAB",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 416,
+    "name": {
+      "fa": "میزان",
+      "en": "Mizan",
+      "ps": "میزان"
+    },
+    "province": {
+      "fa": "زابل",
+      "en": "Zabul",
+      "ps": "زابل"
+    },
+    "province_iso_3166_2": "AF-ZAB",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 417,
+    "name": {
+      "fa": "نوبهار",
+      "en": "Naw Bahar",
+      "ps": "نوبهار"
+    },
+    "province": {
+      "fa": "زابل",
+      "en": "Zabul",
+      "ps": "زابل"
+    },
+    "province_iso_3166_2": "AF-ZAB",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 418,
+    "name": {
+      "fa": "قلات",
+      "en": "Qalat",
+      "ps": "قلات"
+    },
+    "province": {
+      "fa": "زابل",
+      "en": "Zabul",
+      "ps": "زابل"
+    },
+    "province_iso_3166_2": "AF-ZAB",
+    "type": {
+      "fa": "ولسوالی مرکز ولایت",
+      "en": "Provincial capital district",
+      "ps": "د ولایت مرکزي ولسوالۍ"
+    }
+  },
+  {
+    "id": 419,
+    "name": {
+      "fa": "شاهجوی",
+      "en": "Shah Joy",
+      "ps": "شاه جوی"
+    },
+    "province": {
+      "fa": "زابل",
+      "en": "Zabul",
+      "ps": "زابل"
+    },
+    "province_iso_3166_2": "AF-ZAB",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 420,
+    "name": {
+      "fa": "شملزی",
+      "en": "Shamulzayi",
+      "ps": "شمولزی"
+    },
+    "province": {
+      "fa": "زابل",
+      "en": "Zabul",
+      "ps": "زابل"
+    },
+    "province_iso_3166_2": "AF-ZAB",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 421,
+    "name": {
+      "fa": "شینکی",
+      "en": "Shinkay",
+      "ps": "شینکی"
+    },
+    "province": {
+      "fa": "زابل",
+      "en": "Zabul",
+      "ps": "زابل"
+    },
+    "province_iso_3166_2": "AF-ZAB",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 422,
+    "name": {
+      "fa": "ترنک و جلدک",
+      "en": "Tarnak Aw Jaldak",
+      "ps": "ترنک او جلدک"
+    },
+    "province": {
+      "fa": "زابل",
+      "en": "Zabul",
+      "ps": "زابل"
+    },
+    "province_iso_3166_2": "AF-ZAB",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  }
+]

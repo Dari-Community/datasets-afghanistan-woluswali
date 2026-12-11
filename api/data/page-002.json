@@ -1,0 +1,952 @@
+[
+  {
+    "id": 51,
+    "name": {
+      "fa": "بلخ",
+      "en": "Balkh",
+      "ps": "بلخ"
+    },
+    "province": {
+      "fa": "بلخ",
+      "en": "Balkh",
+      "ps": "بلخ"
+    },
+    "province_iso_3166_2": "AF-BAL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 52,
+    "name": {
+      "fa": "چاربولک",
+      "en": "Charbolak",
+      "ps": "چار بولک"
+    },
+    "province": {
+      "fa": "بلخ",
+      "en": "Balkh",
+      "ps": "بلخ"
+    },
+    "province_iso_3166_2": "AF-BAL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 53,
+    "name": {
+      "fa": "چارکنت",
+      "en": "Charkint",
+      "ps": "چارکنټ"
+    },
+    "province": {
+      "fa": "بلخ",
+      "en": "Balkh",
+      "ps": "بلخ"
+    },
+    "province_iso_3166_2": "AF-BAL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 54,
+    "name": {
+      "fa": "چمتال",
+      "en": "Chimtal",
+      "ps": "چمتال"
+    },
+    "province": {
+      "fa": "بلخ",
+      "en": "Balkh",
+      "ps": "بلخ"
+    },
+    "province_iso_3166_2": "AF-BAL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 55,
+    "name": {
+      "fa": "دولت‌آباد",
+      "en": "Dawlatabad",
+      "ps": "دولت آباد"
+    },
+    "province": {
+      "fa": "بلخ",
+      "en": "Balkh",
+      "ps": "بلخ"
+    },
+    "province_iso_3166_2": "AF-BAL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 56,
+    "name": {
+      "fa": "دهدادی",
+      "en": "Dihdadi",
+      "ps": "ده دادی"
+    },
+    "province": {
+      "fa": "بلخ",
+      "en": "Balkh",
+      "ps": "بلخ"
+    },
+    "province_iso_3166_2": "AF-BAL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 57,
+    "name": {
+      "fa": "کلدار",
+      "en": "Kaldar",
+      "ps": "کلدار"
+    },
+    "province": {
+      "fa": "بلخ",
+      "en": "Balkh",
+      "ps": "بلخ"
+    },
+    "province_iso_3166_2": "AF-BAL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 58,
+    "name": {
+      "fa": "خلم",
+      "en": "Khulm",
+      "ps": "خولم"
+    },
+    "province": {
+      "fa": "بلخ",
+      "en": "Balkh",
+      "ps": "بلخ"
+    },
+    "province_iso_3166_2": "AF-BAL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 59,
+    "name": {
+      "fa": "کشنده",
+      "en": "Kishindih",
+      "ps": "کشنده"
+    },
+    "province": {
+      "fa": "بلخ",
+      "en": "Balkh",
+      "ps": "بلخ"
+    },
+    "province_iso_3166_2": "AF-BAL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 60,
+    "name": {
+      "fa": "مارمل",
+      "en": "Marmul",
+      "ps": "مارمل"
+    },
+    "province": {
+      "fa": "بلخ",
+      "en": "Balkh",
+      "ps": "بلخ"
+    },
+    "province_iso_3166_2": "AF-BAL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 61,
+    "name": {
+      "fa": "مزار شریف",
+      "en": "Mazar-i-Sharif",
+      "ps": "مزار شریف"
+    },
+    "province": {
+      "fa": "بلخ",
+      "en": "Balkh",
+      "ps": "بلخ"
+    },
+    "province_iso_3166_2": "AF-BAL",
+    "type": {
+      "fa": "ولسوالی مرکز ولایت",
+      "en": "Provincial capital district",
+      "ps": "د ولایت مرکزي ولسوالۍ"
+    }
+  },
+  {
+    "id": 62,
+    "name": {
+      "fa": "نهرشاهی",
+      "en": "Nahri Shahi",
+      "ps": "نهر شاهی"
+    },
+    "province": {
+      "fa": "بلخ",
+      "en": "Balkh",
+      "ps": "بلخ"
+    },
+    "province_iso_3166_2": "AF-BAL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 63,
+    "name": {
+      "fa": "شولگره",
+      "en": "Sholgara",
+      "ps": "شولګره"
+    },
+    "province": {
+      "fa": "بلخ",
+      "en": "Balkh",
+      "ps": "بلخ"
+    },
+    "province_iso_3166_2": "AF-BAL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 64,
+    "name": {
+      "fa": "شورتپه",
+      "en": "Shortepa",
+      "ps": "شورتپه"
+    },
+    "province": {
+      "fa": "بلخ",
+      "en": "Balkh",
+      "ps": "بلخ"
+    },
+    "province_iso_3166_2": "AF-BAL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 65,
+    "name": {
+      "fa": "زاری",
+      "en": "Zari",
+      "ps": "زاری"
+    },
+    "province": {
+      "fa": "بلخ",
+      "en": "Balkh",
+      "ps": "بلخ"
+    },
+    "province_iso_3166_2": "AF-BAL",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 66,
+    "name": {
+      "fa": "بامیان",
+      "en": "Bamyan",
+      "ps": "بامیان"
+    },
+    "province": {
+      "fa": "بامیان",
+      "en": "Bamyan",
+      "ps": "بامیان"
+    },
+    "province_iso_3166_2": "AF-BAM",
+    "type": {
+      "fa": "ولسوالی مرکز ولایت",
+      "en": "Provincial capital district",
+      "ps": "د ولایت مرکزي ولسوالۍ"
+    }
+  },
+  {
+    "id": 67,
+    "name": {
+      "fa": "کهمرد",
+      "en": "Kahmard",
+      "ps": "کهمرد"
+    },
+    "province": {
+      "fa": "بامیان",
+      "en": "Bamyan",
+      "ps": "بامیان"
+    },
+    "province_iso_3166_2": "AF-BAM",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 68,
+    "name": {
+      "fa": "پنجاب",
+      "en": "Panjab",
+      "ps": "پنجاب"
+    },
+    "province": {
+      "fa": "بامیان",
+      "en": "Bamyan",
+      "ps": "بامیان"
+    },
+    "province_iso_3166_2": "AF-BAM",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 69,
+    "name": {
+      "fa": "سیغان",
+      "en": "Sayghan",
+      "ps": "سیغان"
+    },
+    "province": {
+      "fa": "بامیان",
+      "en": "Bamyan",
+      "ps": "بامیان"
+    },
+    "province_iso_3166_2": "AF-BAM",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 70,
+    "name": {
+      "fa": "شیبر",
+      "en": "Shibar",
+      "ps": "شېبر"
+    },
+    "province": {
+      "fa": "بامیان",
+      "en": "Bamyan",
+      "ps": "بامیان"
+    },
+    "province_iso_3166_2": "AF-BAM",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 71,
+    "name": {
+      "fa": "ورس",
+      "en": "Waras",
+      "ps": "ورس"
+    },
+    "province": {
+      "fa": "بامیان",
+      "en": "Bamyan",
+      "ps": "بامیان"
+    },
+    "province_iso_3166_2": "AF-BAM",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 72,
+    "name": {
+      "fa": "یکاولنگ",
+      "en": "Yakawlang",
+      "ps": "یکاولنګ"
+    },
+    "province": {
+      "fa": "بامیان",
+      "en": "Bamyan",
+      "ps": "بامیان"
+    },
+    "province_iso_3166_2": "AF-BAM",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 73,
+    "name": {
+      "fa": "یکاولنگ ۲",
+      "en": "Yakawlang No 2",
+      "ps": "یکاولنگ ۲"
+    },
+    "province": {
+      "fa": "بامیان",
+      "en": "Bamyan",
+      "ps": "بامیان"
+    },
+    "province_iso_3166_2": "AF-BAM",
+    "type": {
+      "fa": "ولسوالی موقت",
+      "en": "Temporary district",
+      "ps": "موقتي ولسوالۍ"
+    }
+  },
+  {
+    "id": 74,
+    "name": {
+      "fa": "اشترلی",
+      "en": "Ishtarlay",
+      "ps": "اشتارلی"
+    },
+    "province": {
+      "fa": "دایکندی",
+      "en": "Daykundi",
+      "ps": "دایکندی"
+    },
+    "province_iso_3166_2": "AF-DAY",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 75,
+    "name": {
+      "fa": "کجران",
+      "en": "Kajran",
+      "ps": "کجران"
+    },
+    "province": {
+      "fa": "دایکندی",
+      "en": "Daykundi",
+      "ps": "دایکندی"
+    },
+    "province_iso_3166_2": "AF-DAY",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 76,
+    "name": {
+      "fa": "خدیر",
+      "en": "Khadir",
+      "ps": "خادر"
+    },
+    "province": {
+      "fa": "دایکندی",
+      "en": "Daykundi",
+      "ps": "دایکندی"
+    },
+    "province_iso_3166_2": "AF-DAY",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 77,
+    "name": {
+      "fa": "کیتی",
+      "en": "Kiti",
+      "ps": "کیتی"
+    },
+    "province": {
+      "fa": "دایکندی",
+      "en": "Daykundi",
+      "ps": "دایکندی"
+    },
+    "province_iso_3166_2": "AF-DAY",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 78,
+    "name": {
+      "fa": "میرامور",
+      "en": "Miramor",
+      "ps": "میرامور"
+    },
+    "province": {
+      "fa": "دایکندی",
+      "en": "Daykundi",
+      "ps": "دایکندی"
+    },
+    "province_iso_3166_2": "AF-DAY",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 79,
+    "name": {
+      "fa": "نیلی",
+      "en": "Nili",
+      "ps": "نېلی"
+    },
+    "province": {
+      "fa": "دایکندی",
+      "en": "Daykundi",
+      "ps": "دایکندی"
+    },
+    "province_iso_3166_2": "AF-DAY",
+    "type": {
+      "fa": "ولسوالی مرکز ولایت",
+      "en": "Provincial capital district",
+      "ps": "د ولایت مرکزي ولسوالۍ"
+    }
+  },
+  {
+    "id": 80,
+    "name": {
+      "fa": "پاتو",
+      "en": "Patu",
+      "ps": "پاتو"
+    },
+    "province": {
+      "fa": "دایکندی",
+      "en": "Daykundi",
+      "ps": "دایکندی"
+    },
+    "province_iso_3166_2": "AF-DAY",
+    "type": {
+      "fa": "ولسوالی موقت",
+      "en": "Temporary district",
+      "ps": "موقتي ولسوالۍ"
+    }
+  },
+  {
+    "id": 81,
+    "name": {
+      "fa": "سنگ تخت",
+      "en": "Sangi Takht",
+      "ps": "سنګ تخت"
+    },
+    "province": {
+      "fa": "دایکندی",
+      "en": "Daykundi",
+      "ps": "دایکندی"
+    },
+    "province_iso_3166_2": "AF-DAY",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 82,
+    "name": {
+      "fa": "شهرستان",
+      "en": "Shahristan",
+      "ps": "شهرستان"
+    },
+    "province": {
+      "fa": "دایکندی",
+      "en": "Daykundi",
+      "ps": "دایکندی"
+    },
+    "province_iso_3166_2": "AF-DAY",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 83,
+    "name": {
+      "fa": "اناردره",
+      "en": "Anar Dara",
+      "ps": "انار دره"
+    },
+    "province": {
+      "fa": "فراه",
+      "en": "Farah",
+      "ps": "فراه"
+    },
+    "province_iso_3166_2": "AF-FRA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 84,
+    "name": {
+      "fa": "بکواه",
+      "en": "Bakwa",
+      "ps": "بکوا"
+    },
+    "province": {
+      "fa": "فراه",
+      "en": "Farah",
+      "ps": "فراه"
+    },
+    "province_iso_3166_2": "AF-FRA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 85,
+    "name": {
+      "fa": "بالابلوک",
+      "en": "Bala Buluk",
+      "ps": "بالا بلوک"
+    },
+    "province": {
+      "fa": "فراه",
+      "en": "Farah",
+      "ps": "فراه"
+    },
+    "province_iso_3166_2": "AF-FRA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 86,
+    "name": {
+      "fa": "فراه",
+      "en": "Farah",
+      "ps": "فراه"
+    },
+    "province": {
+      "fa": "فراه",
+      "en": "Farah",
+      "ps": "فراه"
+    },
+    "province_iso_3166_2": "AF-FRA",
+    "type": {
+      "fa": "ولسوالی مرکز ولایت",
+      "en": "Provincial capital district",
+      "ps": "د ولایت مرکزي ولسوالۍ"
+    }
+  },
+  {
+    "id": 87,
+    "name": {
+      "fa": "گلستان",
+      "en": "Gulistan",
+      "ps": "ګلستان"
+    },
+    "province": {
+      "fa": "فراه",
+      "en": "Farah",
+      "ps": "فراه"
+    },
+    "province_iso_3166_2": "AF-FRA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 88,
+    "name": {
+      "fa": "خاک‌سفید",
+      "en": "Khaki Safed",
+      "ps": "خاک سفېد"
+    },
+    "province": {
+      "fa": "فراه",
+      "en": "Farah",
+      "ps": "فراه"
+    },
+    "province_iso_3166_2": "AF-FRA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 89,
+    "name": {
+      "fa": "لاش و جوین",
+      "en": "Lash Wa Juwayn",
+      "ps": "لاش او جواین"
+    },
+    "province": {
+      "fa": "فراه",
+      "en": "Farah",
+      "ps": "فراه"
+    },
+    "province_iso_3166_2": "AF-FRA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 90,
+    "name": {
+      "fa": "پرچمن",
+      "en": "Pur Chaman",
+      "ps": "پر چمن"
+    },
+    "province": {
+      "fa": "فراه",
+      "en": "Farah",
+      "ps": "فراه"
+    },
+    "province_iso_3166_2": "AF-FRA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 91,
+    "name": {
+      "fa": "پشت‌رود",
+      "en": "Pusht Rod",
+      "ps": "پشت رود"
+    },
+    "province": {
+      "fa": "فراه",
+      "en": "Farah",
+      "ps": "فراه"
+    },
+    "province_iso_3166_2": "AF-FRA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 92,
+    "name": {
+      "fa": "قلعه‌کاه",
+      "en": "Qala i Kah",
+      "ps": "قلعه کاه"
+    },
+    "province": {
+      "fa": "فراه",
+      "en": "Farah",
+      "ps": "فراه"
+    },
+    "province_iso_3166_2": "AF-FRA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 93,
+    "name": {
+      "fa": "شیب‌کوه",
+      "en": "Shib Koh",
+      "ps": "شېب کوه"
+    },
+    "province": {
+      "fa": "فراه",
+      "en": "Farah",
+      "ps": "فراه"
+    },
+    "province_iso_3166_2": "AF-FRA",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 94,
+    "name": {
+      "fa": "المار",
+      "en": "Almar",
+      "ps": "المار"
+    },
+    "province": {
+      "fa": "فاریاب",
+      "en": "Faryab",
+      "ps": "فاریاب"
+    },
+    "province_iso_3166_2": "AF-FYB",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 95,
+    "name": {
+      "fa": "اندخوی",
+      "en": "Andkhoy",
+      "ps": "اندخوی"
+    },
+    "province": {
+      "fa": "فاریاب",
+      "en": "Faryab",
+      "ps": "فاریاب"
+    },
+    "province_iso_3166_2": "AF-FYB",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 96,
+    "name": {
+      "fa": "بلچراغ",
+      "en": "Bilchiragh",
+      "ps": "بېلچراغ"
+    },
+    "province": {
+      "fa": "فاریاب",
+      "en": "Faryab",
+      "ps": "فاریاب"
+    },
+    "province_iso_3166_2": "AF-FYB",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 97,
+    "name": {
+      "fa": "دولت‌آباد",
+      "en": "Dawlat Abad",
+      "ps": "دولت آباد"
+    },
+    "province": {
+      "fa": "فاریاب",
+      "en": "Faryab",
+      "ps": "فاریاب"
+    },
+    "province_iso_3166_2": "AF-FYB",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 98,
+    "name": {
+      "fa": "گرزیوان",
+      "en": "Gurziwan",
+      "ps": "ګورزیوان"
+    },
+    "province": {
+      "fa": "فاریاب",
+      "en": "Faryab",
+      "ps": "فاریاب"
+    },
+    "province_iso_3166_2": "AF-FYB",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 99,
+    "name": {
+      "fa": "خان چارباغ",
+      "en": "Khani Chahar Bagh",
+      "ps": "خانه چارباغ"
+    },
+    "province": {
+      "fa": "فاریاب",
+      "en": "Faryab",
+      "ps": "فاریاب"
+    },
+    "province_iso_3166_2": "AF-FYB",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  },
+  {
+    "id": 100,
+    "name": {
+      "fa": "خواجه سبزپوش",
+      "en": "Khwaja Sabz Posh",
+      "ps": "خواجه سبز پوش"
+    },
+    "province": {
+      "fa": "فاریاب",
+      "en": "Faryab",
+      "ps": "فاریاب"
+    },
+    "province_iso_3166_2": "AF-FYB",
+    "type": {
+      "fa": "ولسوالی",
+      "en": "District",
+      "ps": "ولسوالۍ"
+    }
+  }
+]
