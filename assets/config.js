@@ -8,8 +8,8 @@ window.DATASET_CONFIG = {
   title: "دیتاست ولسوالی‌های افغانستان",
   description:
     "دیتاست ساده و رایگان شامل اطلاعات ۴۲۲ ولسوالی افغانستان: نام ولسوالی، ولایت و نوع، به سه زبان دری، انگلیسی و پشتو؛ مناسب برای وب‌سایت‌ها و برنامه‌ها.",
-  repository: "https://github.com/Dari-Community/datasets-afghanistan-woluswali",
-  publicBaseUrl: "https://dari-community.github.io",
+  repository: "https://github.com/Laal-Community/datasets-afghanistan-woluswali",
+  publicBaseUrl: "https://laal-community.github.io",
   manifestUrl: "./api/manifest.json",
   dataUrl: "./api/AfghanistanDistricts",
   recordsKey: "records",

@@ -35,14 +35,14 @@
 ټول معلومات په یوه عمومي JSON فایل کې، پرته له پوستکي (extension)، شته دي:
 
 ```
-https://dari-community.github.io/datasets-afghanistan-woluswali/api/AfghanistanDistricts
+https://laal-community.github.io/datasets-afghanistan-woluswali/api/AfghanistanDistricts
 ```
 
 د JavaScript په کارولو سره بېلګه:
 
 ```js
 const response = await fetch(
-  "https://dari-community.github.io/datasets-afghanistan-woluswali/api/AfghanistanDistricts",
+  "https://laal-community.github.io/datasets-afghanistan-woluswali/api/AfghanistanDistricts",
 );
 const data = await response.json();
 console.log(data.records);
@@ -68,7 +68,7 @@ const kabul = data.records.filter((d) => d.province_iso_3166_2 === "AF-KAB");
 - د ولسوالیو لړلیک: [فارسي ویکي‌پېډیا — ولسوالی‌های افغانستان](https://fa.wikipedia.org/wiki/ولسوالی‌های_افغانستان)
 - موقتي ولسوالۍ: د افغانستان د احصایې او معلوماتو ملي ادارې (NSIA) د اداري وېش لېست، د [citypopulation.de](https://www.citypopulation.de/en/afghanistan/admin/) له لارې؛ هماغه سرچینه چې ویکي‌پېډیا ورته اشاره کړې ده.
 - انګلیسي او پښتو نومونه: [ویکي‌ډېټا](https://www.wikidata.org/)
-- د ولایتونو نومونه او کوډونه: [د افغانستان د ولایتونو ډیټاسیټ](https://github.com/Dari-Community/dataset-afghanistan-provinces)
+- د ولایتونو نومونه او کوډونه: [د افغانستان د ولایتونو ډیټاسیټ](https://github.com/Laal-Community/dataset-afghanistan-provinces)
 
 ## یادښتونه
 

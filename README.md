@@ -35,14 +35,14 @@
 تمام داده‌ها در یک فایل JSON عمومی و بدون پسوند در دسترس است:
 
 ```
-https://dari-community.github.io/datasets-afghanistan-woluswali/api/AfghanistanDistricts
+https://laal-community.github.io/datasets-afghanistan-woluswali/api/AfghanistanDistricts
 ```
 
 نمونه استفاده با JavaScript:
 
 ```js
 const response = await fetch(
-  "https://dari-community.github.io/datasets-afghanistan-woluswali/api/AfghanistanDistricts",
+  "https://laal-community.github.io/datasets-afghanistan-woluswali/api/AfghanistanDistricts",
 );
 const data = await response.json();
 console.log(data.records);
@@ -68,7 +68,7 @@ const kabul = data.records.filter((d) => d.province_iso_3166_2 === "AF-KAB");
 - فهرست ولسوالی‌ها: [ویکی‌پدیای فارسی — ولسوالی‌های افغانستان](https://fa.wikipedia.org/wiki/ولسوالی‌های_افغانستان)
 - ولسوالی‌های موقت: فهرست تقسیمات اداری اداره ملی احصائیه و معلومات افغانستان (NSIA)، از طریق [citypopulation.de](https://www.citypopulation.de/en/afghanistan/admin/)؛ همان منبعی که جدول ویکی‌پدیا به آن ارجاع داده است.
 - نام‌های انگلیسی و پشتو: [ویکی‌دیتا](https://www.wikidata.org/)
-- نام و کد ولایت‌ها: [دیتاست ولایت‌های افغانستان](https://github.com/Dari-Community/dataset-afghanistan-provinces)
+- نام و کد ولایت‌ها: [دیتاست ولایت‌های افغانستان](https://github.com/Laal-Community/dataset-afghanistan-provinces)
 
 ## یادداشت‌ها
 
